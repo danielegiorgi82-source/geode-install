@@ -44,7 +44,22 @@
   <title>GEODE</title>
   <link rel="manifest" href="manifest.json">
 </head>
-<body>
+<body style="margin:0;background:#0B0A1A">
+  <div id="loader" style="position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 40%,#2a1d4f,#0B0A1A 70%);transition:opacity .5s;z-index:9">
+    <img src="logo.png" alt="GEODE" style="width:72vw;max-width:420px">
+    <div style="margin-top:28px;width:56vw;max-width:300px;height:10px;border-radius:6px;background:#ffffff18;overflow:hidden">
+      <div style="height:100%;width:40%;border-radius:6px;background:linear-gradient(90deg,#67E8F9,#C084FC,#FCD34D);animation:ld 1.3s ease-in-out infinite"></div>
+    </div>
+    <p style="font:600 16px -apple-system,Helvetica,sans-serif;color:#cbbef0;margin-top:18px">Caricamento della caverna…</p>
+    <p style="font:13px -apple-system,Helvetica,sans-serif;color:#8a7fb0;margin:0">la prima volta ci vogliono alcuni secondi</p>
+  </div>
+  <style>@keyframes ld{0%{transform:translateX(-110%)}100%{transform:translateX(260%)}}</style>
+  <script>
+    window.addEventListener('flutter-first-frame', function () {
+      var l = document.getElementById('loader');
+      l.style.opacity = 0; setTimeout(function () { l.remove(); }, 600);
+    });
+  </script>
   <!--
     You can customize the "flutter_bootstrap.js" script.
     This is useful to provide a custom configuration to the Flutter loader
