@@ -10,21 +10,28 @@ img{width:112px;height:112px;border-radius:26px;box-shadow:0 0 40px #6c5cff66}
 h1{font-size:30px;letter-spacing:4px;margin:20px 0 6px}
 p{color:#a9b0d6;line-height:1.5}
 .btn{display:block;margin:28px 0 18px;padding:18px;border-radius:16px;background:linear-gradient(135deg,#7b5cff,#22d3ee);color:#fff;font-weight:700;font-size:19px;text-decoration:none}
+.play{display:block;margin:28px 0 10px;padding:22px 18px;border-radius:18px;background:linear-gradient(135deg,#ffcf4a,#f59e0b);color:#2a1600;font-weight:800;font-size:21px;text-decoration:none;box-shadow:0 0 30px #f59e0b55}
+.sub{font-size:13px;color:#8d94bd;margin:0 0 6px}
+.ipa{margin-top:34px;border-top:1px solid #23264a;padding-top:8px}
 .note{font-size:14px;background:#12142a;border-radius:14px;padding:14px 16px;text-align:left}
 #safari{display:none}
 </style></head><body><main>
 <img src="icon-512.png" alt="">
 <h1>GEODE</h1>
 <p>Versione di prova 1.0.0 (21): forziere della settimana con anteprima dei premi.</p>
+<a class="play" href="gioca/">Gioca subito nel browser<br><span style="font-size:15px;font-weight:600">(qualsiasi telefono)</span></a>
+<p class="sub">Funziona su iPhone e Android, senza installare nulla.</p>
+<div class="ipa"><p class="sub">App per iPhone (solo iPhone registrati)</p>
 <div id="safari"><p><b>Apri questa pagina in Safari</b> per installare.</p><a class="btn" id="aps" href="#">Apri in Safari</a></div>
 <a class="btn" id="inst" href="itms-services://?action=download-manifest&amp;url=https://danielegiorgi82-source.github.io/geode-install/manifest.plist">Installa GEODE</a>
 <div class="note">Tocca <b>Installa</b> e attendi che l'icona compaia nella schermata Home.<br><br>
 Se all'apertura appare <b>"Sviluppatore non attendibile"</b>: Impostazioni &gt; Generali &gt; VPN e gestione dispositivi, scegli il profilo sviluppatore e tocca <b>Autorizza</b>.<br><br>
 Se chiede la <b>Modalità sviluppatore</b>: Impostazioni &gt; Privacy e sicurezza &gt; Modalità sviluppatore, attivala e riavvia.</div>
+</div>
 </main>
 <script>
 var ua=navigator.userAgent;var ios=/iPhone|iPad|iPod/.test(ua);
 var safari=ios&&/Safari\//.test(ua)&&!/CriOS|FxiOS|EdgiOS|GSA|FBAN|FBAV|Instagram|Line\//.test(ua)&&/Version\//.test(ua);
-if(ios&&!safari){var u='x-safari-'+location.href;document.getElementById('safari').style.display='block';document.getElementById('inst').style.display='none';document.getElementById('aps').href=u;location.href=u;}
+if(ios&&!safari){var u='x-safari-'+location.href;document.getElementById('safari').style.display='block';document.getElementById('inst').style.display='none';document.getElementById('aps').href=u;}
 </script>
 </body></html>
